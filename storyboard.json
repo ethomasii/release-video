@@ -1,0 +1,34 @@
+[
+  {
+    "scene": 1,
+    "caption": "Dagster 1.13.33: faster backfills",
+    "clip": "scene_0.mp4",
+    "has_voiceover": true,
+    "narration": "Dagster 1.13.33 speeds up asset backfills and run submission with fewer database queries per run.",
+    "prompt": "Cinematic macro shot of a tangled web of glowing amber threads straightening into clean parallel lines, a wave of golden light racing through a dark crystalline lattice, smooth fast motion, shallow depth of field, deep blue and gold palette"
+  },
+  {
+    "scene": 2,
+    "caption": "Dagster 1.13.32: SSH secure by default",
+    "clip": "scene_1.mp4",
+    "has_voiceover": true,
+    "narration": "Dagster 1.13.32 verifies SSH host keys by default, and dbt Fusion support graduates to beta.",
+    "prompt": "A massive ornate vault door in a dark digital corridor, a luminous key-shaped light scanning and verifying a glowing lock before it opens, beside a prism of data splitting into new colors, moody teal and violet lighting, slow dolly-in"
+  },
+  {
+    "scene": 3,
+    "caption": "Prefect 3.9.7: safer deploys, masked secrets",
+    "clip": "scene_2.mp4",
+    "has_voiceover": true,
+    "narration": "Prefect 3.9.7 keeps paused deployments paused on redeploy, masks your Docket Redis URL, and parses JSON job variables.",
+    "prompt": "A calm river of light flowing through a control room of floating switches, one switch stays gently dimmed and holds still as new streams rush past it, a veil of frosted glass softly hides a glowing cable, cinematic soft focus, cool blue tones"
+  },
+  {
+    "scene": 4,
+    "caption": "Prefect 3.9.8: Just JSON",
+    "clip": "scene_3.mp4",
+    "has_voiceover": true,
+    "narration": "Prefect 3.9.8 drops orjson for standard JSON; add it explicitly if your code imports it.",
+    "prompt": "A single ornate mechanical gear dissolving into drifting particles while a simple, clean glowing curly-brace-like ribbon of light takes its place, minimalist dark studio, elegant slow motion, warm orange accent on charcoal background"
+  }
+]
