@@ -1,34 +1,34 @@
 [
   {
     "scene": 1,
-    "caption": "Dagster 1.13.33: faster backfills",
+    "caption": "Dagster 1.13.34: S3 URL leak fixed",
     "clip": "scene_0.mp4",
     "has_voiceover": true,
-    "narration": "Dagster 1.13.33 speeds up asset backfills and run submission with fewer database queries per run.",
-    "prompt": "Cinematic macro shot of a tangled web of glowing amber threads straightening into clean parallel lines, a wave of golden light racing through a dark crystalline lattice, smooth fast motion, shallow depth of field, deep blue and gold palette"
+    "narration": "Dagster 1.13.34 fixes a security issue where short-lived presigned S3 URLs could leak into logs and error messages.",
+    "prompt": "Cinematic macro shot of a glowing glass key dissolving into mist inside a dark server corridor, then a steel shutter slides down sealing a leak of light droplets. Cool blue and teal palette, slow dolly in, shallow depth of field."
   },
   {
     "scene": 2,
-    "caption": "Dagster 1.13.32: SSH secure by default",
+    "caption": "orjson removed: Dagster 1.13.34, Prefect 3.8.9",
     "clip": "scene_1.mp4",
     "has_voiceover": true,
-    "narration": "Dagster 1.13.32 verifies SSH host keys by default, and dbt Fusion support graduates to beta.",
-    "prompt": "A massive ornate vault door in a dark digital corridor, a luminous key-shaped light scanning and verifying a glowing lock before it opens, beside a prism of data splitting into new colors, moody teal and violet lighting, slow dolly-in"
+    "narration": "Both projects dropped orjson as a precaution: Dagster 1.13.34, and Prefect 3.8.9, which switches new JSON results to the standard backend.",
+    "prompt": "Two parallel rivers of luminous data streams, one amber and one violet, each passing through a gate where a cracked crystal gear is lifted out and replaced with a clean polished one. Slow lateral tracking shot, soft volumetric light."
   },
   {
     "scene": 3,
-    "caption": "Prefect 3.9.7: safer deploys, masked secrets",
+    "caption": "Token last-used dates in Dagster UI",
     "clip": "scene_2.mp4",
     "has_voiceover": true,
-    "narration": "Prefect 3.9.7 keeps paused deployments paused on redeploy, masks your Docket Redis URL, and parses JSON job variables.",
-    "prompt": "A calm river of light flowing through a control room of floating switches, one switch stays gently dimmed and holds still as new streams rush past it, a veil of frosted glass softly hides a glowing cable, cinematic soft focus, cool blue tones"
+    "narration": "Dagster 1.13.34 also shows when each token was last used, on the Tokens tab and Provisioning page.",
+    "prompt": "A wall of floating brass tokens in a dim vault, each one slowly lighting with a warm glow as a soft sweeping beam of light passes over it, revealing faint trails of recent use. Elegant slow orbit camera, moody golden tones."
   },
   {
     "scene": 4,
-    "caption": "Prefect 3.9.8: Just JSON",
+    "caption": "Prefect 3.9.9 nightlies: Dask cancellation",
     "clip": "scene_3.mp4",
     "has_voiceover": true,
-    "narration": "Prefect 3.9.8 drops orjson for standard JSON; add it explicitly if your code imports it.",
-    "prompt": "A single ornate mechanical gear dissolving into drifting particles while a simple, clean glowing curly-brace-like ribbon of light takes its place, minimalist dark studio, elegant slow motion, warm orange accent on charcoal background"
+    "narration": "Prefect's 3.9.9 nightlies preview Dask task runner cancellation and deprecate return_state on Task.submit.",
+    "prompt": "A night sky of scattered glowing nodes forming a distributed cluster. A pulse of light travels through it and one node gently halts mid-motion as its tendrils retract. Dawn light rises on the horizon. Wide cinematic crane shot, deep indigo to orange gradient."
   }
 ]
